@@ -7,7 +7,7 @@ def simular_caminata(pasos, num_intentos, tipo_de_borracho):
     for _ in range(num_intentos):
         campo = Campo()
         borracho = tipo_de_borracho()
-        origen = Coordenada(0, 0)
+        origen = Coordenada(0, 0,0)
         campo.añadir_borracho(borracho, origen)
         simulacion_distancia = caminata(campo, borracho, pasos)
         distancias.append(round(simulacion_distancia, 1))

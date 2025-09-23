@@ -12,4 +12,4 @@ class BorrachoTradicional(Borracho):
         super().__init__()
 
     def camina(self):
-        return random.choice([(0, 1), (0, -1), (1, 0), (-1, 0)])
+        return random.choice([(0,0,1), (0,0,-1), (0,1,0), (0,-1,0), (1,0,0), (-1,0,0)])
