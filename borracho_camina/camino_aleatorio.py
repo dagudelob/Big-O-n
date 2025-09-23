@@ -1,6 +1,6 @@
-from borracho_camina.borracho import BorrachoTradicional
-from borracho_camina.campo import Campo
-from borracho_camina.coordenada import Coordenada
+from borracho import BorrachoTradicional
+from campo import Campo
+from coordenada import Coordenada
 
 def simular_caminata(pasos, num_intentos, tipo_de_borracho):
     distancias = []
